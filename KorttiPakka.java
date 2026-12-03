@@ -3,14 +3,9 @@ import java.util.Collections;
 
 public class KorttiPakka {
     
-    private ArrayList<Kortti> pakka = new ArrayList<Kortti>();
+    public ArrayList<Kortti> pakka = new ArrayList<Kortti>();
 
     public KorttiPakka() {
-
-    }
-
-    public void teePakka() {
-
         String[] maat = {"Hertta", "Ruutu", "Risti", "Pata"};
 
         for (int i = 0; i < maat.length; i++) {
