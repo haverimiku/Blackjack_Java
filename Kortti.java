@@ -29,7 +29,6 @@ public class Kortti {
 
     @Override 
     public String toString() {
-        // käsittele kuvakortit
-        return maa + " " + arvo;
+        return maa + " " + (arvo == 1 ? "Ässä" : (arvo == 11 ? "Jätkä" : (arvo == 12 ? "Kuningatar" : (arvo == 13 ? "Kuningas" : arvo))));
     }
 }
